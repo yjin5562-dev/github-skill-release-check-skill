@@ -1,0 +1,16 @@
+.env
+*.key
+*.pem
+*.pdf
+*.epub
+*.mobi
+*.db
+*.sqlite
+*.mp3
+*.mp4
+*.mov
+*.wav
+private/
+customer-data/
+node_modules/
+__pycache__/
